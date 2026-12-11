@@ -3,46 +3,63 @@
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
     font-size: 16px;
     font-weight: 400;
-    line-height: 1.6;
-    background-color: #f4f1ea;
-    color: #111111;
+    line-height: 1.65;
+    background-color: #f3f5f9;
+    color: #141c2b;
     margin: 0;
-    padding: 20px;
+    padding: 28px 18px;
 }
 
 p {
     margin-top: 0;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
 }
 
 h1,
 h2 {
+    font-family: Georgia, "Times New Roman", serif;
     font-weight: 700;
     margin-top: 0;
 }
 
 #judul {
-    background-color: rgb(0, 255, 217);
-    padding: 16px 20px;
-    border: 3px solid #111111;
+    background-color: rgb(15, 33, 71);
+    color: #ffffff;
+    padding: 22px 24px;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
     text-align: center;
 }
 
 #judul h1 {
-    margin-bottom: 4px;
+    font-size: 34px;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
 }
 
 #judul p {
     margin-bottom: 0;
     font-weight: 700;
+    color: hsl(45, 86%, 60%);
+}
+
+header nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 header {
-    max-width: 760px;
-    margin: 0 auto 20px auto;
+    max-width: 780px;
+    margin: 0 auto 22px auto;
     text-align: center;
 }
 
@@ -50,46 +67,40 @@ nav {
     margin-bottom: 16px;
 }
 
-nav ul {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
 nav a {
     display: inline-block;
     text-decoration: none;
-    background-color: hsl(0, 0%, 7%);
-    color: #ffffff;
+    background-color: #ffffff;
+    color: #0f2147;
     padding: 8px 16px;
     font-weight: 700;
-    border: 2px solid #111111;
+    border: 1.5px solid #0f2147;
+    border-radius: 8px;
 }
 
 .kartu {
     background-color: #ffffff;
     width: 100%;
-    max-width: 760px;
-    padding: 16px 24px;
-    border: 3px solid #111111;
-    margin: 0 auto 16px auto;
-    box-sizing: border-box;
+    max-width: 780px;
+    padding: 22px 24px;
+    border: 1.5px solid #dbe2ee;
+    border-radius: 12px;
+    margin: 0 auto 18px auto;
 }
 
 h2 {
-    color: crimson;
+    font-size: 22px;
+    color: #0f2147;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
 }
 
 .biodata-konten {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 18px;
 }
 
 .biodata-konten ul {
@@ -102,18 +113,22 @@ h2 {
 img {
     display: block;
     margin: 0;
-    border: 2px solid #111111;
+    padding: 4px;
+    background-color: #ffffff;
+    border: 2px solid #d4af37;
+    border-radius: 8px;
 }
 
 .galeri {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
+    gap: 14px;
 }
 
 .galeri-item {
-    background-color: #f4f1ea;
-    border: 2px solid #111111;
+    background-color: #f8fafd;
+    border: 1.5px solid #dce3f0;
+    border-radius: 8px;
     padding: 14px;
 }
 
@@ -121,16 +136,19 @@ img {
     margin-top: 0;
     margin-bottom: 8px;
     font-size: 16px;
+    color: #0f2147;
 }
 
 .galeri-item p {
     margin-bottom: 0;
     font-size: 14px;
+    color: #334155;
 }
 
 .galeri-utama {
     grid-column: span 2;
-    background-color: rgb(0, 255, 217);
+    background-color: rgb(253, 249, 236);
+    border: 2px solid #d4af37;
 }
 
 @media (max-width: 600px) {
@@ -149,18 +167,20 @@ img {
 }
 
 footer {
-    max-width: 760px;
-    margin: 20px auto 0 auto;
+    max-width: 780px;
+    margin: 22px auto 0 auto;
     text-align: center;
     font-size: 14px;
+    color: #475569;
 }
 
 footer a {
     display: inline-block;
-    background-color: #111111;
+    background-color: #0f2147;
     color: #ffffff;
     text-decoration: none;
-    padding: 4px 12px;
-    border: 2px solid #111111;
+    padding: 6px 14px;
+    border: 1.5px solid #d4af37;
+    border-radius: 8px;
     font-weight: 700;
 }
